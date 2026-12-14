@@ -9,6 +9,7 @@ Coordino operaciones de técnicos de redes en ThNET y construyo el software con 
 ## Sistemas en producción
 
 El código de los sistemas internos es privado. Puedo mostrar una demostración a pedido.
+Para el más grande escribí un **[caso de estudio](https://github.com/GriffithFan/carrot-caso-de-estudio)**: el problema, las nueve decisiones de arquitectura y lo que costó cada una.
 
 | Proyecto | Qué resuelve | Con qué |
 |---|---|---|
