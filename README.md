@@ -15,7 +15,7 @@ El código de los sistemas internos es privado. Puedo mostrar una demostración 
 | **Gestión de operaciones de campo** | Reparto de trabajo por cuadrilla, evidencias, actas automáticas y facturación semanal. Lo usa el equipo todos los días. | Next.js, TypeScript, PostgreSQL, Python |
 | **Automatización de infraestructura de red** | Inventario de equipos, relevamientos y reportes que antes se hacían a mano. | Python, SNMP, Selenium |
 
-## Código abierto
+## Código público
 
 | Repositorio | Qué es | Con qué |
 |---|---|---|
