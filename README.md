@@ -1,0 +1,31 @@
+# Ulises Lazarte
+
+Desarrollo sistemas internos para empresas con equipos en la calle: quién hace qué, qué quedó hecho y qué se puede facturar.
+
+Coordino operaciones de técnicos de redes en ThNET y construyo el software con el que ese trabajo se gestiona. Vengo del soporte en campo y soy técnico electromecánico, así que conozco el problema antes de escribir el código.
+
+**[Portfolio](https://portfolio-mocha-three-38.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/ulises-lazarte-82a9412ab/)** · **ulises@thnet.com.ar**
+
+## Sistemas en producción
+
+El código de los sistemas internos es privado. Puedo mostrar una demostración a pedido.
+
+| Proyecto | Qué resuelve | Con qué |
+|---|---|---|
+| **Gestión de operaciones de campo** | Reparto de trabajo por cuadrilla, evidencias, actas automáticas y facturación semanal. Lo usa el equipo todos los días. | Next.js, TypeScript, PostgreSQL, Python |
+| **Automatización de infraestructura de red** | Inventario de equipos, relevamientos y reportes que antes se hacían a mano. | Python, SNMP, Selenium |
+
+## Código abierto
+
+| Repositorio | Qué es | Con qué |
+|---|---|---|
+| [tienda_de_ropa_online](https://github.com/GriffithFan/tienda_de_ropa_online) · [ver demo](https://tienda-de-ropa-online.vercel.app) | Tienda online con carrito, pagos y panel de administración | Next.js, Prisma, PostgreSQL, Mercado Pago |
+| [Crystal-Factory](https://github.com/GriffithFan/Crystal-Factory) | Juego *idle* para Android, en desarrollo | Unity, C# |
+| [vue-crypto-dashboard](https://github.com/GriffithFan/vue-crypto-dashboard) | Panel de precios de criptomonedas | Vue 3, TypeScript, Pinia |
+| [Portfolio](https://github.com/GriffithFan/Portfolio) | Mi sitio personal | React, TypeScript, Tailwind CSS |
+
+## Con qué trabajo
+
+**Aplicaciones:** TypeScript, Next.js, React, Node.js, PostgreSQL, Prisma  
+**Automatización:** Python, Selenium, SNMP, generación de documentos  
+**Infraestructura:** Linux, nginx, PM2, Docker, respaldos y monitoreo
