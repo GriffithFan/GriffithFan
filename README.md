@@ -30,7 +30,7 @@ Para el más grande escribí un **[caso de estudio](https://github.com/GriffithF
 | [Crystal-Factory](https://github.com/GriffithFan/Crystal-Factory) | Juego *idle* para Android, en desarrollo | Unity, C# |
 | [vue-crypto-dashboard](https://github.com/GriffithFan/vue-crypto-dashboard) | Panel de precios de criptomonedas | Vue 3, TypeScript, Pinia |
 | [Portfolio](https://github.com/GriffithFan/Portfolio) | Mi sitio personal | React, TypeScript, Tailwind CSS |
-| [estadisticas_lol](https://github.com/GriffithFan/estadisticas_lol) | Estadísticas de jugadores y partidas sobre la API de Riot Games | FastAPI, Vue 3, TypeScript |
+| [estadisticas_lol](https://github.com/GriffithFan/estadisticas_lol) | Estadísticas de jugadores y partidas sobre la API de Riot Games. En migración, con las dos versiones a la vista | FastAPI + JS (desplegada), Express + Vue 3 + TypeScript |
 
 ## Con qué trabajo
 
