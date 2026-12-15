@@ -16,6 +16,12 @@ Para el más grande escribí un **[caso de estudio](https://github.com/GriffithF
 | **Gestión de operaciones de campo** | Reparto de trabajo por cuadrilla, evidencias, actas automáticas y facturación semanal. Lo usa el equipo todos los días. | Next.js, TypeScript, PostgreSQL, Python |
 | **Automatización de infraestructura de red** | Inventario de equipos, relevamientos y reportes que antes se hacían a mano. | Python, SNMP, Selenium |
 
+## En desarrollo
+
+| Proyecto | Qué resuelve | Con qué |
+|---|---|---|
+| **Control de flota e infracciones** | Registra quién tiene cada auto alquilado y atribuye cada multa a quien lo tenía en la fecha del hecho, con confirmación de una persona. Disponibilidad de la flota, consultas asistidas y reporte diario, también desde el celular. | Next.js, TypeScript, PostgreSQL, Playwright |
+
 ## Código público
 
 | Repositorio | Qué es | Con qué |
