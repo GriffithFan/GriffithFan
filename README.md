@@ -26,6 +26,7 @@ Para el más grande escribí un **[caso de estudio](https://github.com/GriffithF
 
 | Repositorio | Qué es | Con qué |
 |---|---|---|
+| [planificador-de-visitas](https://github.com/GriffithFan/planificador-de-visitas) | Reparte trabajos de campo entre personas y días hábiles, y valida el plan contra doce invariantes escritas aparte del algoritmo | TypeScript, Vitest |
 | [tienda_de_ropa_online](https://github.com/GriffithFan/tienda_de_ropa_online) · [ver demo](https://tienda-de-ropa-online.vercel.app) | Tienda online con carrito, pagos y panel de administración | Next.js, Prisma, PostgreSQL, Mercado Pago |
 | [Crystal-Factory](https://github.com/GriffithFan/Crystal-Factory) | Juego *idle* para Android, en desarrollo | Unity, C# |
 | [vue-crypto-dashboard](https://github.com/GriffithFan/vue-crypto-dashboard) | Panel de precios de criptomonedas | Vue 3, TypeScript, Pinia |
