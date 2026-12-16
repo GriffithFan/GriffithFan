@@ -4,7 +4,7 @@ Desarrollo sistemas internos para empresas con equipos en la calle: quién hace 
 
 Coordino operaciones de técnicos de redes en ThNET y construyo el software con el que ese trabajo se gestiona. Vengo del soporte en campo y soy técnico electromecánico, así que conozco el problema antes de escribir el código.
 
-**[Portfolio](https://portfolio-mocha-three-38.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/ulises-lazarte-82a9412ab/)** · **ulises@thnet.com.ar**
+**[Portfolio](https://ulises-lazarte.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/ulises-lazarte-82a9412ab/)** · **ulises@thnet.com.ar**
 
 ## Sistemas en producción
 
